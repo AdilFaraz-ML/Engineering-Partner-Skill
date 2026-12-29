@@ -8,8 +8,6 @@ An AI agent skill that takes a software project from the first idea to a live ap
 
 ### [Get Engineering Partner on Agensi →](https://www.agensi.io/skills/engineering-partner-from-first-idea-to-live-app)
 
-[![Engineering Partner: from first idea to live app](images/01-cover.png)](https://www.agensi.io/skills/engineering-partner-from-first-idea-to-live-app)
-
 > This repository is the public page for the skill. It does not contain the skill or its source code. Engineering Partner is a paid product and is sold only on Agensi.
 
 ## The problem it solves
@@ -32,8 +30,6 @@ Your AI assistant can write code. What usually goes wrong is everything around i
 
 See a [sample plan](sample-plan.md) for a repair shop app.
 
-![One command shows where the project stands and what to do next](images/02-next-step.png)
-
 ## What is inside
 
 | Area | What you get |
@@ -46,8 +42,6 @@ See a [sample plan](sample-plan.md) for a repair shop app.
 | **Deployment** | Release workflows for 14 targets, including AWS, Azure, Google Cloud, Vercel, Netlify and Render |
 | **Computer vision** | 11 guides and 5 tools for datasets, evaluation and speed |
 | **Chat only** | A master prompt for AI chats that cannot run commands |
-
-![A review finding with its fix](images/04-review.png)
 
 ## Four ways to work
 
